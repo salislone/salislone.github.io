@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salislone.github.io/sitemap.xml
